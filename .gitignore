@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+*.duckdb
+*.wal
+.tmp_dagster_home_*
+.env
+config.py
